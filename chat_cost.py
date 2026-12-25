@@ -1,4 +1,4 @@
-question_tokens = 1500
+question_tokens = 1800
 answer_tokens = 500
 
 RATE = 0.35
